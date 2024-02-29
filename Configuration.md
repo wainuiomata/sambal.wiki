@@ -4,7 +4,7 @@ Sambal is configured using environment variables and tries to follow [12-factor]
 
 ## Redis
 
-Redis is used for user sessions and is configured using a connection string.
+Redis is used for user sessions and is configured using a connection string:
 
 ```
 SAMBAL_REDIS_URL=redis://:password@host/0
