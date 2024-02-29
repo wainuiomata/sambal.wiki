@@ -9,10 +9,13 @@ It requires compiling Samba from source, and some things at the time of writing 
 Just a taste...
 
 ```python
->>> from samba.netcmd.domain.models import User, Computer, GroupManagedServiceAccount, Site, Person, OrganizationalPerson
+>>> from samba.netcmd.domain.models import (User, Computer, GroupManagedServiceAccount, Site, Subnet,
+                                            Person, OrganizationalPerson, ClaimType, ValueType,
+                                            AttributeSchema, ClassSchema, AuthenticationSilo,
+                                            AuthenticationPolicy)
 >>> users = User.query(samdb)
 >>> for user in users:
->>> ... print(f"{user.dn}: {user.account_name}")
+>>>     print(f"{user.dn}: {user.account_name}")
 >>> users = User.query(samdb, polymorphic=True)
 >>> gmsa = GroupManagedServiceAccount.get(samdb, account_name="foo$")
 ```
