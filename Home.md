@@ -2,7 +2,7 @@
 
 Sambal is an experimental web interface using the new Samba models. Note that these models are really new, so running this now won't be very easy.
 
-It requires compiling Samba from source, and some things at the time of writing are still to be merged into master, but they will.
+It requires compiling the lastest Samba master branch from source.
 
 # Samba Models
 
