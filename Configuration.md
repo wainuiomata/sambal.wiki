@@ -14,10 +14,15 @@ Make sure you put a password on Redis! don't just leave it open.
 
 ## Sessions
 
-Sessions are encrypted using SAMBAL_SECRET, the application won't start if this is empty or not set.
+Sessions are signed using `SAMBAL_SESSION_SECRET`, the application won't start if this is empty or not set.
+
+A second secret `SAMBAL_AUTH_SECRET` for the authtkt cookie also needs to be set. Please set this to a different secret, [don't re-use session secret](https://docs.pylonsproject.org/projects/pyramid/en/latest/narr/security.html#admonishment-against-secret-sharing).
+
+See: 
 
 ```
-SAMBAL_SECRET=secret-key-goes-here
+SAMBAL_SESSION_SECRET=session-secret-goes-here
+SAMBAL_AUTH_SECRET=authtkt-secret-goes-here
 ```
 
 Put a unique secret in there for every installation and don't ever let that secret get leaked.
