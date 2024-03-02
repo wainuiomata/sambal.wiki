@@ -25,4 +25,4 @@ SAMBAL_SESSION_SECRET=session-secret-goes-here
 SAMBAL_AUTH_SECRET=authtkt-secret-goes-here
 ```
 
-Put a unique secret in there for every installation and don't ever let that secret get leaked.
+Use a unique set of secrets for every installation and don't ever let secrets leak or put them in git.
