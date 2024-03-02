@@ -14,10 +14,10 @@ Make sure you put a password on Redis! don't just leave it open.
 
 ## Sessions
 
-Sessions are encrypted using SAMBAL_SESSION_SECRET, the application won't start if this is empty or not set.
+Sessions are encrypted using SAMBAL_SECRET, the application won't start if this is empty or not set.
 
 ```
-SAMBAL_SESSION_SECRET=secret-key-goes-here
+SAMBAL_SECRET=secret-key-goes-here
 ```
 
 Put a unique secret in there for every installation and don't ever let that secret get leaked.
