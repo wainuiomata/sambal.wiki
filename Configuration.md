@@ -29,6 +29,6 @@ Use a unique set of secrets for every installation and don't ever let secrets le
 
 ## HTTPS and HSTS
 
-When `SAMBAL_HTTPS` is set to True it will use this to set cookie_secure on the session and auth-tkt cookies, this setting defaults to False.
+If `SAMBAL_HTTPS` is set to True it will set `secure` on both the session and auth-tkt cookies, this setting defaults to False.
 
-When `SAMBAL_HSTS` is set to True it will also set HSTS headers in addition in the security headers tween, this does not make sense if SAMBAL_HTTPS is False.
+If `SAMBAL_HSTS` is set to True it will also set HTTP Strict-Transport-Security headers in addition, this does not make sense if SAMBAL_HTTPS is False.
