@@ -1,5 +1,7 @@
 # Securing Sambal
 
+## Secrets and environment variables
+
 Sambal isn't really designed to be put onto the Internet, and it is very much experimental at this point.
 
 Use this on internal networks only.
@@ -16,7 +18,7 @@ You MUST also put a password on Redis, don't use an unsecured Redis installation
 
 In the future the application may check for this and refuse to start on unsecured Redis intallations (no password).
 
-# Using HTTPS
+## Using HTTPS
 
 If you put Nginx or Apache in front adding HTTP to the site, make sure to also set these:
 
