@@ -28,3 +28,7 @@ If you put Nginx or Apache in front adding HTTP to the site, make sure to also s
 Sambal will not do a redirect to https, this is up to the web server config to do.
 
 HSTS is optional but recommended.
+
+## Having an outbound proxy
+
+People will try putting random stuff in the URL field for the host, you will need an outbout proxy and strictly control what the Sambal host can connect to.
