@@ -16,7 +16,7 @@ Don't use the same secret for `SAMBAL_AUTH_SECRET` and `SAMBAL_SESSION_SECRET` a
 
 You MUST also put a password on Redis, don't use an unsecured Redis installation for putting credentials into for logged-in users.
 
-In the future the application may check for this and refuse to start on unsecured Redis intallations (no password).
+The application will now check for this and refuse to start on unsecured Redis intallations (no password).
 
 ## Using HTTPS
 
