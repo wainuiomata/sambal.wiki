@@ -19,3 +19,9 @@ Just a taste...
 >>> users = User.query(samdb, polymorphic=True)
 >>> gmsa = GroupManagedServiceAccount.get(samdb, account_name="foo$")
 ```
+
+# Model Incubator
+
+There are a lot of models and many of them are not in Samba yet. They don't actually need to be at first, but over time any new models created here are free to be donated to upstream Samba.
+
+Think of this project as an incubator for new models, to develop them here before upstreaming to Samba if they accept them.
