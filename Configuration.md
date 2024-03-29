@@ -2,6 +2,17 @@
 
 Sambal is configured using environment variables and tries to follow [12-factor](https://12factor.net/) design.
 
+## Setting the host and port
+
+Optionally change the default HOST and PORT the web application is served on.
+
+```
+SAMBAL_HOST=127.0.0.1
+SAMBAL_PORT=8000
+```
+
+If you want to serve on all interfaces, set `SAMBAL_HOST=0.0.0.0` as the host.
+
 ## Redis
 
 Redis is used for user sessions and is configured using a connection string:
@@ -11,6 +22,12 @@ SAMBAL_REDIS_URL=redis://:password@host/0
 ```
 
 Make sure you put a password on Redis! don't just leave it open.
+
+### Redis Alternatives
+
+Redis alternatives like Valkey may also be used as these mature, it remains untested at this point, but should work fine.
+
+Others include KeyDB and DragonflyDB.
 
 ## Sessions
 
