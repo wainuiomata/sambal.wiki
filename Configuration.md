@@ -25,7 +25,7 @@ Make sure you put a password on Redis! don't just leave it open.
 
 ### Redis Alternatives
 
-Redis alternatives like Valkey may also be used as these mature, it remains untested at this point, but should work fine.
+Redis alternatives like Valkey may also be used as these mature, remains untested at this point, but should work fine.
 
 Others include KeyDB and DragonflyDB.
 
